@@ -1,0 +1,160 @@
+Dependencies for Project 'sample', Target 'LandTiger_LPC1768 (release)': (DO NOT MODIFY !)
+CompilerVersion: 6220000::V6.22::ARMCLANG
+F (.\Source\startup_LPC17xx.s)(0x694112AA)(--cpu Cortex-M3 --pd "__EVAL SETA 1" -g --diag_suppress=A1950W -I .\Source -I .\Source\CMSIS_core -I .\Source\GLCD -I .\Source\timer -I .\Source\button_EXINT -I .\Source\TouchPanel-IC:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include--pd "__UVISION_VERSION SETA 540"--pd "LPC175x_6x SETA 1"--list .\listings\startup_lpc17xx.lst--xref -o .\objects\startup_lpc17xx.o--depend .\objects\startup_lpc17xx.d)
+F (.\Source\sample.c)(0x696F6A7A)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/sample.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\GLCD\GLCD.h)(0x696E82F6)
+I (Source\timer\timer.h)(0x695E67B8)
+I (Source\music\music.h)(0x69415866)
+I (Source\RIT\RIT.h)(0x695E698C)
+I (Source\adc\adc.h)(0x695E728A)
+I (Source\TouchPanel\TouchPanel.h)(0x694112AC)
+I (Source\joystick\joystick.h)(0x6937F738)
+I (Source\led\led.h)(0x694414AA)
+I (Source\button_EXINT\button.h)(0x694112AA)
+F (.\Source\system_LPC17xx.c)(0x694112AA)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/system_lpc17xx.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+F (.\Source\timer\IRQ_timer.c)(0x695EF002)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/irq_timer.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\timer\timer.h)(0x695E67B8)
+I (Source\music\music.h)(0x69415866)
+I (Source\GLCD\GLCD.h)(0x696E82F6)
+I (Source\RIT\RIT.h)(0x695E698C)
+I (Source\adc\adc.h)(0x695E728A)
+I (Source\TouchPanel\TouchPanel.h)(0x694112AC)
+F (.\Source\timer\lib_timer.c)(0x696F6A7A)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/lib_timer.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\timer\timer.h)(0x695E67B8)
+I (Source\music\music.h)(0x69415866)
+F (.\Source\timer\timer.h)(0x695E67B8)()
+F (.\Source\GLCD\AsciiLib.c)(0x694112AC)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/asciilib.o -MMD)
+I (Source\GLCD\AsciiLib.h)(0x694112AC)
+F (.\Source\GLCD\AsciiLib.h)(0x694112AC)()
+F (.\Source\GLCD\GLCD.c)(0x696F6F7C)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/glcd.o -MMD)
+I (Source\GLCD\GLCD.h)(0x696E82F6)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\timer\timer.h)(0x695E67B8)
+I (Source\music\music.h)(0x69415866)
+I (Source\RIT\RIT.h)(0x695E698C)
+I (Source\adc\adc.h)(0x695E728A)
+I (Source\GLCD\AsciiLib.h)(0x694112AC)
+F (.\Source\GLCD\GLCD.h)(0x696E82F6)()
+F (.\Source\GLCD\HzLib.c)(0x694112AC)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/hzlib.o -MMD)
+I (Source\GLCD\HzLib.h)(0x694112AC)
+F (.\Source\GLCD\HzLib.h)(0x694112AC)()
+F (.\Source\TouchPanel\TouchPanel.c)(0x694112AC)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/touchpanel.o -MMD)
+I (Source\GLCD\GLCD.h)(0x696E82F6)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\timer\timer.h)(0x695E67B8)
+I (Source\music\music.h)(0x69415866)
+I (Source\RIT\RIT.h)(0x695E698C)
+I (Source\adc\adc.h)(0x695E728A)
+I (Source\TouchPanel\TouchPanel.h)(0x694112AC)
+F (.\Source\TouchPanel\TouchPanel.h)(0x694112AC)()
+F (.\Source\CMSIS_core\cmsis_armclang.h)(0x694112AA)()
+F (.\Source\CMSIS_core\cmsis_compiler.h)(0x694112AA)()
+F (.\Source\CMSIS_core\cmsis_version.h)(0x694112AA)()
+F (.\Source\CMSIS_core\core_cm3.h)(0x694112AA)()
+F (.\Source\CMSIS_core\mpu_armv7.h)(0x694112AC)()
+F (.\Source\button_EXINT\IRQ_button.c)(0x695F82B4)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/irq_button.o -MMD)
+I (Source\button_EXINT\button.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\timer\timer.h)(0x695E67B8)
+I (Source\music\music.h)(0x69415866)
+I (Source\GLCD\GLCD.h)(0x696E82F6)
+I (Source\RIT\RIT.h)(0x695E698C)
+I (Source\adc\adc.h)(0x695E728A)
+F (.\Source\button_EXINT\lib_button.c)(0x694C615C)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/lib_button.o -MMD)
+I (Source\button_EXINT\button.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+F (.\Source\button_EXINT\button.h)(0x694112AA)()
+F (.\Source\joystick\funct_joystick.c)(0x69441482)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/funct_joystick.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\joystick\joystick.h)(0x6937F738)
+I (Source\joystick\..\led\led.h)(0x694414AA)
+F (.\Source\joystick\joystick.h)(0x6937F738)()
+F (.\Source\joystick\lib_joystick.c)(0x694438E0)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/lib_joystick.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\joystick\joystick.h)(0x6937F738)
+F (.\Source\RIT\IRQ_RIT.c)(0x696F7B7A)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/irq_rit.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\RIT\RIT.h)(0x695E698C)
+I (Source\adc\adc.h)(0x695E728A)
+I (Source\led\led.h)(0x694414AA)
+I (Source\GLCD\GLCD.h)(0x696E82F6)
+I (Source\timer\timer.h)(0x695E67B8)
+I (Source\music\music.h)(0x69415866)
+F (.\Source\RIT\lib_RIT.c)(0x6959743A)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/lib_rit.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\RIT\RIT.h)(0x695E698C)
+I (Source\adc\adc.h)(0x695E728A)
+F (.\Source\RIT\RIT.h)(0x695E698C)()
+F (.\Source\led\funct_led.c)(0x694413B8)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/funct_led.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\led\led.h)(0x694414AA)
+F (.\Source\led\led.h)(0x694414AA)()
+F (.\Source\led\lib_led.c)(0x69441086)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/lib_led.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\led\led.h)(0x694414AA)
+F (.\Source\adc\adc.h)(0x695E728A)()
+F (.\Source\adc\IRQ_adc.c)(0x696F7BD2)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/irq_adc.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\adc\adc.h)(0x695E728A)
+I (Source\timer\timer.h)(0x695E67B8)
+I (Source\music\music.h)(0x69415866)
+F (.\Source\adc\lib_adc.c)(0x695E7820)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/lib_adc.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\adc\adc.h)(0x695E728A)
+F (.\Source\adc-music\adc-music.h)(0x695E6658)()
+F (.\Source\adc-music\IRQ_adc-music.c)(0x695E9FB2)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/irq_adc-music.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\adc-music\adc-music.h)(0x695E6658)
+I (Source\led\led.h)(0x694414AA)
+I (Source\timer\timer.h)(0x695E67B8)
+I (Source\music\music.h)(0x69415866)
+F (.\Source\adc-music\lib_adc-music.c)(0x695E6658)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/lib_adc-music.o -MMD)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+I (Source\adc-music\adc-music.h)(0x695E6658)
+F (.\Source\music\music.c)(0x695E67B8)(-xc -std=c90 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -fno-function-sections -I ./Source -I ./Source/CMSIS_core -I ./Source/GLCD -I ./Source/timer -I ./Source/button_EXINT -I ./Source/TouchPanel -I ./Source/joystick -I ./Source/led -I ./Source/adc -I ./Source/adc-music -I ./Source/RIT -I ./Source/music-IC:/Keil_v5/ARM/PACK/Keil/LPC1700_DFP/2.7.1/Device/Include-D__UVISION_VERSION="540" -DLPC175x_6x-o ./objects/music.o -MMD)
+I (Source\music\music.h)(0x69415866)
+I (Source\timer\timer.h)(0x695E67B8)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\LPC17xx.h)(0x5E1DD2C4)
+I (Source\CMSIS_core\core_cm3.h)(0x694112AA)
+I (C:\Keil_v5\ARM\PACK\Keil\LPC1700_DFP\2.7.1\Device\Include\system_LPC17xx.h)(0x58494DA2)
+F (.\Source\music\music.h)(0x69415866)()
